@@ -46,7 +46,7 @@
     "classnames": "^2.3.2",
     "clipboard": "^2.0.11",
     "pluralize": "^8.0.0",
-    "preact": "^10.18.1",
+    "preact": "^11.3.0",
     "prismjs": "^1.29.0",
     "react-simple-code-editor": "^0.11.3"
   }
